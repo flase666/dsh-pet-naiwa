@@ -1,0 +1,20 @@
+{
+  // 默认隐藏内置蓝毛女仆，只显示奶蛙宠物包（随时可在设置页切回）
+  "pets": [
+    {
+      "name": "蓝毛小女仆",
+      "id": "main",
+      "size": 462,
+      "balanceEnabled": false,
+      "whisperEnabled": false,
+      "workStatusEnabled": false,
+      "fixedEnabled": false,
+      "display": "none",
+      "position": {
+        "corner": "top-right",
+        "marginX": 24,
+        "marginY": 100
+      }
+    }
+  ]
+}
